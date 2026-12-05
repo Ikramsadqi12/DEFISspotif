@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.campus.defissportifs.ValidationAndSecurityTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-04T19:45:20.732Z" hostname="DESKTOP-SK1EDJH" time="0.045">
+  <properties/>
+  <testcase name="testPasswordHashing" classname="com.campus.defissportifs.ValidationAndSecurityTest" time="0.003"/>
+  <testcase name="testNumericValidation" classname="com.campus.defissportifs.ValidationAndSecurityTest" time="0.003"/>
+  <testcase name="testDateRangeValidation" classname="com.campus.defissportifs.ValidationAndSecurityTest" time="0.011"/>
+  <testcase name="testRolePermissions" classname="com.campus.defissportifs.ValidationAndSecurityTest" time="0.014"/>
+  <testcase name="testEmailValidation" classname="com.campus.defissportifs.ValidationAndSecurityTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
